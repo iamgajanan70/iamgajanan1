@@ -1,6 +1,6 @@
 <div align="center">
   
-  # 🌌 iamGajanan - 3D Particle & Bone Gestures Engine
+  # 🌌 iamGajanan  - 3D Particle & Bone Gestures Engine
   
   **Next-Generation Browser Interactive Experience**
   
@@ -16,13 +16,13 @@
 
 ## 🚀 The Vision
 
-Welcome to the **iamGajanan 3D System**, a high-performance, cinematic web experiment that bridges the gap between human biomechanics and digital particle physics. By utilizing your webcam, this engine maps your skeletal hand joints in real-time and uses your gestures to manipulate a massive 3D particle swarm. 
+Welcome to the **Hand gesture 3D System**, a high-performance, cinematic web experiment that bridges the gap between human biomechanics and digital particle physics. By utilizing your webcam, this engine maps your skeletal hand joints in real-time and uses your gestures to manipulate a massive 3D particle swarm. 
 
 No controllers. No keyboards. Just you, the void, and 15,000 mathematically tethered points of light.
 
 ## ⚡ Mind-Blowing Features
 
-- 🖐 **Real-Time Hand Tracking:** Powered by Google's MediaPipe, the engine tracks 21 distinct 3D landmarks on your hand at 60 FPS.
+- 🖐 **Real-Time Hand Tracking:** Powered by Google's MediaPipe, the engine tracks 21 distinct 3D landmarks on your hand at 60 to 120 FPS.
 - 🦴 **Skeletal Rendering:** Watch a glowing, cyberpunk-inspired wireframe of your hand skeleton interact with the 3D space.
 - 🌌 **Massive Particle System:** A highly optimized WebGL particle system using `THREE.PointsMaterial` and additive blending to render 15,000 individual nodes.
 - 🪄 **Dynamic Gesture Recognition:**
